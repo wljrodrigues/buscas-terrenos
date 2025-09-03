@@ -1,0 +1,211 @@
+[
+    {
+        "descricao": "ANA - Ag\u00eancia Nacional de \u00c1guas e Saneamento B\u00e1sico",
+        "url": "https://www.snirh.gov.br/arcgis/services/INDE/Camadas/MapServer/WMSServer",
+        "nivel_no": "Nacional",
+        "wmsAvailable": true,
+        "wfsAvailable": false,
+        "wcsAvailable": false,
+        "wmsGetCapabilities": "https://www.snirh.gov.br/arcgis/services/INDE/Camadas/MapServer/WMSServer?service=wms&request=GetCapabilities&version=1.3.0",
+        "wfsGetCapabilities": null,
+        "wcsGetCapabilities": null
+    },
+    {
+        "descricao": "ANTT - Ag\u00eancia Nacional de Transporte Terrestres",
+        "url": "https://geoservicos.inde.gov.br/geoserver/ANTT/ows",
+        "nivel_no": "Nacional",
+        "wmsAvailable": true,
+        "wfsAvailable": true,
+        "wcsAvailable": true,
+        "wmsGetCapabilities": "https://geoservicos.inde.gov.br/geoserver/ANTT/ows?service=wms&request=GetCapabilities&version=1.3.0",
+        "wfsGetCapabilities": "https://geoservicos.inde.gov.br/geoserver/ANTT/ows?service=wfs&request=GetCapabilities&version=2.0.0",
+        "wcsGetCapabilities": "https://geoservicos.inde.gov.br/geoserver/ANTT/ows?service=wcs&request=GetCapabilities&version=1.1.1"
+    },
+    {
+        "descricao": "DNIT - Departamento Nacional de Infraestrutura de Transportes",
+        "url": "https://geoservicos.inde.gov.br/geoserver/DNIT/ows",
+        "nivel_no": "Nacional",
+        "wmsAvailable": true,
+        "wfsAvailable": true,
+        "wcsAvailable": true,
+        "wmsGetCapabilities": "https://geoservicos.inde.gov.br/geoserver/DNIT/ows?service=wms&request=GetCapabilities&version=1.3.0",
+        "wfsGetCapabilities": "https://geoservicos.inde.gov.br/geoserver/DNIT/ows?service=wfs&request=GetCapabilities&version=2.0.0",
+        "wcsGetCapabilities": "https://geoservicos.inde.gov.br/geoserver/DNIT/ows?service=wcs&request=GetCapabilities&version=1.1.1"
+    },
+    {
+        "descricao": "IBAMA - Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renov\u00e1veis",
+        "url": "https://geoservicos.inde.gov.br/geoserver/IBAMA/ows",
+        "nivel_no": "Nacional",
+        "wmsAvailable": true,
+        "wfsAvailable": true,
+        "wcsAvailable": true,
+        "wmsGetCapabilities": "https://geoservicos.inde.gov.br/geoserver/IBAMA/ows?service=wms&request=GetCapabilities&version=1.3.0",
+        "wfsGetCapabilities": "https://geoservicos.inde.gov.br/geoserver/IBAMA/ows?service=wfs&request=GetCapabilities&version=2.0.0",
+        "wcsGetCapabilities": "https://geoservicos.inde.gov.br/geoserver/IBAMA/ows?service=wcs&request=GetCapabilities&version=1.1.1"
+    },
+    {
+        "descricao": "MAPA - Minist\u00e9rio da Agricultura e Pecu\u00e1ria",
+        "url": "https://geoservicos.inde.gov.br/geoserver/MAPA/ows",
+        "nivel_no": "Nacional",
+        "wmsAvailable": true,
+        "wfsAvailable": true,
+        "wcsAvailable": true,
+        "wmsGetCapabilities": "https://geoservicos.inde.gov.br/geoserver/MAPA/ows?service=wms&request=GetCapabilities&version=1.3.0",
+        "wfsGetCapabilities": "https://geoservicos.inde.gov.br/geoserver/MAPA/ows?service=wfs&request=GetCapabilities&version=2.0.0",
+        "wcsGetCapabilities": "https://geoservicos.inde.gov.br/geoserver/MAPA/ows?service=wcs&request=GetCapabilities&version=1.1.1"
+    },
+    {
+        "descricao": "MB/DHN - Diretoria de Hidrografia e Navega\u00e7\u00e3o",
+        "url": "https://www.dhn.mar.mil.br/geoserver/ows",
+        "nivel_no": "Nacional",
+        "wmsAvailable": true,
+        "wfsAvailable": true,
+        "wcsAvailable": true,
+        "wmsGetCapabilities": "https://www.dhn.mar.mil.br/geoserver/ows?service=wms&request=GetCapabilities&version=1.3.0",
+        "wfsGetCapabilities": "https://www.dhn.mar.mil.br/geoserver/ows?service=wfs&request=GetCapabilities&version=2.0.0",
+        "wcsGetCapabilities": "https://www.dhn.mar.mil.br/geoserver/ows?service=wcs&request=GetCapabilities&version=1.1.1"
+    },
+    {
+        "descricao": "MDIC - Minist\u00e9rio do Desenvolvimento, Ind\u00fastria, Com\u00e9rcio e Servi\u00e7os",
+        "url": "https://geoservicos.inde.gov.br/geoserver/MDIC/ows",
+        "nivel_no": "Nacional",
+        "wmsAvailable": true,
+        "wfsAvailable": true,
+        "wcsAvailable": true,
+        "wmsGetCapabilities": "https://geoservicos.inde.gov.br/geoserver/MDIC/ows?service=wms&request=GetCapabilities&version=1.3.0",
+        "wfsGetCapabilities": "https://geoservicos.inde.gov.br/geoserver/MDIC/ows?service=wfs&request=GetCapabilities&version=2.0.0",
+        "wcsGetCapabilities": "https://geoservicos.inde.gov.br/geoserver/MDIC/ows?service=wcs&request=GetCapabilities&version=1.1.1"
+    },
+    {
+        "descricao": "MMA - Minist\u00e9rio do Meio Ambiente e Mudan\u00e7a do Clima",
+        "url": "https://geoservicos.inde.gov.br/geoserver/MMA/ows",
+        "nivel_no": "Nacional",
+        "wmsAvailable": true,
+        "wfsAvailable": true,
+        "wcsAvailable": true,
+        "wmsGetCapabilities": "https://geoservicos.inde.gov.br/geoserver/MMA/ows?service=wms&request=GetCapabilities&version=1.3.0",
+        "wfsGetCapabilities": "https://geoservicos.inde.gov.br/geoserver/MMA/ows?service=wfs&request=GetCapabilities&version=2.0.0",
+        "wcsGetCapabilities": "https://geoservicos.inde.gov.br/geoserver/MMA/ows?service=wcs&request=GetCapabilities&version=1.1.1"
+    },
+    {
+        "descricao": "MP - Minist\u00e9rio do Planejamento e Or\u00e7amento",
+        "url": "https://geoservicos.inde.gov.br/geoserver/MP/ows",
+        "nivel_no": "Nacional",
+        "wmsAvailable": true,
+        "wfsAvailable": true,
+        "wcsAvailable": true,
+        "wmsGetCapabilities": "https://geoservicos.inde.gov.br/geoserver/MP/ows?service=wms&request=GetCapabilities&version=1.3.0",
+        "wfsGetCapabilities": "https://geoservicos.inde.gov.br/geoserver/MP/ows?service=wfs&request=GetCapabilities&version=2.0.0",
+        "wcsGetCapabilities": "https://geoservicos.inde.gov.br/geoserver/MP/ows?service=wcs&request=GetCapabilities&version=1.1.1"
+    },
+    {
+        "descricao": "MPA - Minist\u00e9rio de Pesca e Aquicultura",
+        "url": "https://geoservicos.inde.gov.br/geoserver/MPA/ows",
+        "nivel_no": "Nacional",
+        "wmsAvailable": true,
+        "wfsAvailable": true,
+        "wcsAvailable": true,
+        "wmsGetCapabilities": "https://geoservicos.inde.gov.br/geoserver/MPA/ows?service=wms&request=GetCapabilities&version=1.3.0",
+        "wfsGetCapabilities": "https://geoservicos.inde.gov.br/geoserver/MPA/ows?service=wfs&request=GetCapabilities&version=2.0.0",
+        "wcsGetCapabilities": "https://geoservicos.inde.gov.br/geoserver/MPA/ows?service=wcs&request=GetCapabilities&version=1.1.1"
+    },
+    {
+        "descricao": "MTR - Minist\u00e9rio dos Transportes",
+        "url": "https://geoservicos.inde.gov.br/geoserver/MTR/ows",
+        "nivel_no": "Nacional",
+        "wmsAvailable": true,
+        "wfsAvailable": true,
+        "wcsAvailable": true,
+        "wmsGetCapabilities": "https://geoservicos.inde.gov.br/geoserver/MTR/ows?service=wms&request=GetCapabilities&version=1.3.0",
+        "wfsGetCapabilities": "https://geoservicos.inde.gov.br/geoserver/MTR/ows?service=wfs&request=GetCapabilities&version=2.0.0",
+        "wcsGetCapabilities": "https://geoservicos.inde.gov.br/geoserver/MTR/ows?service=wcs&request=GetCapabilities&version=1.1.1"
+    },
+    {
+        "descricao": "MTUR - Minist\u00e9rio do Turismo",
+        "url": "https://geoservicos.inde.gov.br/geoserver/MTUR/ows",
+        "nivel_no": "Nacional",
+        "wmsAvailable": true,
+        "wfsAvailable": true,
+        "wcsAvailable": true,
+        "wmsGetCapabilities": "https://geoservicos.inde.gov.br/geoserver/MTUR/ows?service=wms&request=GetCapabilities&version=1.3.0",
+        "wfsGetCapabilities": "https://geoservicos.inde.gov.br/geoserver/MTUR/ows?service=wfs&request=GetCapabilities&version=2.0.0",
+        "wcsGetCapabilities": "https://geoservicos.inde.gov.br/geoserver/MTUR/ows?service=wcs&request=GetCapabilities&version=1.1.1"
+    },
+    {
+        "descricao": "IDE/Sisema (MG) - IDE - Sistema Estadual de Meio Ambiente e Recursos H\u00eddricos",
+        "url": "https://idesisema.meioambiente.mg.gov.br/geoserver/ows",
+        "nivel_no": "Estadual",
+        "wmsAvailable": true,
+        "wfsAvailable": true,
+        "wcsAvailable": true,
+        "wmsGetCapabilities": "https://idesisema.meioambiente.mg.gov.br/geoserver/ows?service=wms&request=GetCapabilities&version=1.3.0",
+        "wfsGetCapabilities": "https://idesisema.meioambiente.mg.gov.br/geoserver/ows?service=wfs&request=GetCapabilities&version=2.0.0",
+        "wcsGetCapabilities": "https://idesisema.meioambiente.mg.gov.br/geoserver/ows?service=wcs&request=GetCapabilities&version=1.1.1"
+    },
+    {
+        "descricao": "IEDE (RS) - Infraestrutura Estadual de Dados Espaciais do Rio Grande do Sul",
+        "url": "https://www.iede.rs.gov.br/geoserver/ows",
+        "nivel_no": "Estadual",
+        "wmsAvailable": true,
+        "wfsAvailable": true,
+        "wcsAvailable": true,
+        "wmsGetCapabilities": "https://www.iede.rs.gov.br/geoserver/ows?service=wms&request=GetCapabilities&version=1.3.0",
+        "wfsGetCapabilities": "https://www.iede.rs.gov.br/geoserver/ows?service=wfs&request=GetCapabilities&version=2.0.0",
+        "wcsGetCapabilities": "https://www.iede.rs.gov.br/geoserver/ows?service=wcs&request=GetCapabilities&version=1.1.1"
+    },
+    {
+        "descricao": "INEA (RJ) - Instituto Estadual do Ambiente",
+        "url": "https://geoservicos.inea.rj.gov.br/geoserver/ows",
+        "nivel_no": "Estadual",
+        "wmsAvailable": true,
+        "wfsAvailable": true,
+        "wcsAvailable": true,
+        "wmsGetCapabilities": "https://geoservicos.inea.rj.gov.br/geoserver/ows?service=wms&request=GetCapabilities&version=1.3.0",
+        "wfsGetCapabilities": "https://geoservicos.inea.rj.gov.br/geoserver/ows?service=wfs&request=GetCapabilities&version=2.0.0",
+        "wcsGetCapabilities": "https://geoservicos.inea.rj.gov.br/geoserver/ows?service=wcs&request=GetCapabilities&version=1.1.1"
+    },
+    {
+        "descricao": "SEMA (CE) - Secretaria do Meio Ambiente e Mudan\u00e7a do Clima do Estado do Cear\u00e1",
+        "url": "https://geoservicos.sema.ce.gov.br/geoserver/ows",
+        "nivel_no": "Estadual",
+        "wmsAvailable": true,
+        "wfsAvailable": true,
+        "wcsAvailable": true,
+        "wmsGetCapabilities": "https://geoservicos.sema.ce.gov.br/geoserver/ows?service=wms&request=GetCapabilities&version=1.3.0",
+        "wfsGetCapabilities": "https://geoservicos.sema.ce.gov.br/geoserver/ows?service=wfs&request=GetCapabilities&version=2.0.0",
+        "wcsGetCapabilities": "https://geoservicos.sema.ce.gov.br/geoserver/ows?service=wcs&request=GetCapabilities&version=1.1.1"
+    },
+    {
+        "descricao": "SEMACE (CE) - Superintend\u00eancia Estadual do Meio Ambiente do Cear\u00e1",
+        "url": "https://geoservicos.semace.ce.gov.br/geoserver/ows",
+        "nivel_no": "Estadual",
+        "wmsAvailable": true,
+        "wfsAvailable": true,
+        "wcsAvailable": true,
+        "wmsGetCapabilities": "https://geoservicos.semace.ce.gov.br/geoserver/ows?service=wms&request=GetCapabilities&version=1.3.0",
+        "wfsGetCapabilities": "https://geoservicos.semace.ce.gov.br/geoserver/ows?service=wfs&request=GetCapabilities&version=2.0.0",
+        "wcsGetCapabilities": "https://geoservicos.semace.ce.gov.br/geoserver/ows?service=wcs&request=GetCapabilities&version=1.1.1"
+    },
+    {
+        "descricao": "FMADS - Funda\u00e7\u00e3o Municipal do Meio Ambiente e Desenvolvimento Sustent\u00e1vel de S\u00e3o Jos\u00e9 (SC)",
+        "url": "https://geoservicos.inde.gov.br/geoserver/FMADS/ows",
+        "nivel_no": "Municipal",
+        "wmsAvailable": true,
+        "wfsAvailable": true,
+        "wcsAvailable": true,
+        "wmsGetCapabilities": "https://geoservicos.inde.gov.br/geoserver/FMADS/ows?service=wms&request=GetCapabilities&version=1.3.0",
+        "wfsGetCapabilities": "https://geoservicos.inde.gov.br/geoserver/FMADS/ows?service=wfs&request=GetCapabilities&version=2.0.0",
+        "wcsGetCapabilities": "https://geoservicos.inde.gov.br/geoserver/FMADS/ows?service=wcs&request=GetCapabilities&version=1.1.1"
+    },
+    {
+        "descricao": "Prefeitura de Cabo Frio (RJ)",
+        "url": "https://geoservicos.cabofrio.rj.gov.br/geoserver/ows",
+        "nivel_no": "Municipal",
+        "wmsAvailable": true,
+        "wfsAvailable": true,
+        "wcsAvailable": true,
+        "wmsGetCapabilities": "https://geoservicos.cabofrio.rj.gov.br/geoserver/ows?service=wms&request=GetCapabilities&version=1.3.0",
+        "wfsGetCapabilities": "https://geoservicos.cabofrio.rj.gov.br/geoserver/ows?service=wfs&request=GetCapabilities&version=2.0.0",
+        "wcsGetCapabilities": "https://geoservicos.cabofrio.rj.gov.br/geoserver/ows?service=wcs&request=GetCapabilities&version=1.1.1"
+    }
+]
